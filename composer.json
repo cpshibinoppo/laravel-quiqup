@@ -1,0 +1,32 @@
+{
+    "name": "shibin/laravel-quiqup",
+    "description": "Laravel package for integrating the Quiqup delivery API (create, track, and manage orders)",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Shibin\\Quiqup\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "cpshibin",
+            "email": "cpshibinoppo@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "php": "^8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/validation": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "illuminate/http": "^8.0|^9.0|^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Shibin\\Quiqup\\QuiqupServiceProvider"
+            ]
+        }
+    }
+}
